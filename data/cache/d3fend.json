@@ -1,6 +1,6 @@
 {
   "T1001": {
-    "fetched": "2026-10-30T15:05:08.138Z",
+    "fetched": "2026-11-29T15:42:42.527Z",
     "items": [
       {
         "id": "RelayPatternAnalysis",
@@ -60,7 +60,7 @@
     ]
   },
   "T1003": {
-    "fetched": "2026-10-30T15:05:08.988Z",
+    "fetched": "2026-11-29T15:42:43.304Z",
     "items": [
       {
         "id": "WebSessionAccessMediation",
@@ -305,7 +305,7 @@
     ]
   },
   "T1003.001": {
-    "fetched": "2026-10-30T15:05:09.830Z",
+    "fetched": "2026-11-29T15:42:44.081Z",
     "items": [
       {
         "id": "ProcessLineageAnalysis",
@@ -370,7 +370,7 @@
     ]
   },
   "T1003.003": {
-    "fetched": "2026-10-30T15:05:10.670Z",
+    "fetched": "2026-11-29T15:42:44.857Z",
     "items": [
       {
         "id": "Multi-factorAuthentication",
@@ -420,7 +420,7 @@
     ]
   },
   "T1003.008": {
-    "fetched": "2026-10-30T15:05:11.501Z",
+    "fetched": "2026-11-29T15:42:45.686Z",
     "items": [
       {
         "id": "CredentialTransmissionScoping",
@@ -535,7 +535,7 @@
     ]
   },
   "T1005": {
-    "fetched": "2026-10-30T15:05:12.364Z",
+    "fetched": "2026-11-29T15:42:46.467Z",
     "items": [
       {
         "id": "ContentFiltering",
@@ -595,7 +595,7 @@
     ]
   },
   "T1007": {
-    "fetched": "2026-10-30T15:05:13.206Z",
+    "fetched": "2026-11-29T15:42:47.241Z",
     "items": [
       {
         "id": "ExecutableAllowlisting",
@@ -630,7 +630,7 @@
     ]
   },
   "T1011": {
-    "fetched": "2026-10-30T15:05:14.047Z",
+    "fetched": "2026-11-29T15:42:48.023Z",
     "items": [
       {
         "id": "NetworkTrafficSignatureAnalysis",
@@ -680,7 +680,7 @@
     ]
   },
   "T1016": {
-    "fetched": "2026-10-30T15:05:14.876Z",
+    "fetched": "2026-11-29T15:42:48.791Z",
     "items": [
       {
         "id": "DecoyFile",
@@ -780,7 +780,7 @@
     ]
   },
   "T1018": {
-    "fetched": "2026-10-30T15:05:15.711Z",
+    "fetched": "2026-11-29T15:42:49.565Z",
     "items": [
       {
         "id": "ExecutableDenylisting",
@@ -920,7 +920,7 @@
     ]
   },
   "T1021": {
-    "fetched": "2026-10-30T15:05:16.603Z",
+    "fetched": "2026-11-29T15:42:50.355Z",
     "items": [
       {
         "id": "RemoteTerminalSessionDetection",
@@ -980,7 +980,7 @@
     ]
   },
   "T1021.001": {
-    "fetched": "2026-10-30T15:05:17.436Z",
+    "fetched": "2026-11-29T15:42:51.131Z",
     "items": [
       {
         "id": "ApplicationProtocolCommandAnalysis",
@@ -1040,7 +1040,7 @@
     ]
   },
   "T1021.004": {
-    "fetched": "2026-10-30T15:05:18.274Z",
+    "fetched": "2026-11-29T15:42:51.918Z",
     "items": [
       {
         "id": "UserGeolocationLogonPatternAnalysis",
@@ -1100,7 +1100,7 @@
     ]
   },
   "T1027": {
-    "fetched": "2026-10-30T15:05:19.129Z",
+    "fetched": "2026-11-29T15:42:52.814Z",
     "items": [
       {
         "id": "FileIntegrityMonitoring",
@@ -1180,7 +1180,7 @@
     ]
   },
   "T1033": {
-    "fetched": "2026-10-30T15:05:19.963Z",
+    "fetched": "2026-11-29T15:42:53.619Z",
     "items": [
       {
         "id": "ExecutableAllowlisting",
@@ -1340,7 +1340,7 @@
     ]
   },
   "T1036": {
-    "fetched": "2026-10-30T15:05:20.803Z",
+    "fetched": "2026-11-29T15:42:54.406Z",
     "items": [
       {
         "id": "LocalFilePermissions",
@@ -1440,7 +1440,7 @@
     ]
   },
   "T1036.005": {
-    "fetched": "2026-10-30T15:05:21.660Z",
+    "fetched": "2026-11-29T15:42:55.179Z",
     "items": [
       {
         "id": "FileEncryption",
@@ -1510,7 +1510,7 @@
     ]
   },
   "T1037": {
-    "fetched": "2026-10-30T15:05:22.511Z",
+    "fetched": "2026-11-29T15:42:55.956Z",
     "items": [
       {
         "id": "ContentFiltering",
@@ -1615,7 +1615,7 @@
     ]
   },
   "T1040": {
-    "fetched": "2026-10-30T15:05:23.355Z",
+    "fetched": "2026-11-29T15:42:56.893Z",
     "items": [
       {
         "id": "DNSTrafficAnalysis",
@@ -1625,7 +1625,7 @@
     ]
   },
   "T1041": {
-    "fetched": "2026-10-30T15:05:24.186Z",
+    "fetched": "2026-11-29T15:42:57.673Z",
     "items": [
       {
         "id": "NetworkTrafficSignatureAnalysis",
@@ -1735,11 +1735,11 @@
     ]
   },
   "T1046": {
-    "fetched": "2026-10-30T15:05:25.020Z",
+    "fetched": "2026-11-29T15:42:58.442Z",
     "items": []
   },
   "T1047": {
-    "fetched": "2026-10-30T15:05:25.866Z",
+    "fetched": "2026-11-29T15:42:59.217Z",
     "items": [
       {
         "id": "PerHostDownload-UploadRatioAnalysis",
@@ -1829,7 +1829,7 @@
     ]
   },
   "T1048": {
-    "fetched": "2026-10-30T15:05:26.701Z",
+    "fetched": "2026-11-29T15:42:59.988Z",
     "items": [
       {
         "id": "ProtocolMetadataAnomalyDetection",
@@ -1949,7 +1949,7 @@
     ]
   },
   "T1048.003": {
-    "fetched": "2026-10-30T15:05:27.537Z",
+    "fetched": "2026-11-29T15:43:00.770Z",
     "items": [
       {
         "id": "ApplicationProtocolCommandAnalysis",
@@ -2009,7 +2009,7 @@
     ]
   },
   "T1049": {
-    "fetched": "2026-10-30T15:05:28.381Z",
+    "fetched": "2026-11-29T15:43:01.547Z",
     "items": [
       {
         "id": "SystemCallAnalysis",
@@ -2024,7 +2024,7 @@
     ]
   },
   "T1053": {
-    "fetched": "2026-10-30T15:05:29.242Z",
+    "fetched": "2026-11-29T15:43:02.314Z",
     "items": [
       {
         "id": "Hardware-basedProcessIsolation",
@@ -2164,7 +2164,7 @@
     ]
   },
   "T1053.005": {
-    "fetched": "2026-10-30T15:05:30.089Z",
+    "fetched": "2026-11-29T15:43:03.118Z",
     "items": [
       {
         "id": "SystemCallFiltering",
@@ -2249,7 +2249,7 @@
     ]
   },
   "T1055": {
-    "fetched": "2026-10-30T15:05:30.937Z",
+    "fetched": "2026-11-29T15:43:03.893Z",
     "items": [
       {
         "id": "RestoreFile",
@@ -2374,7 +2374,7 @@
     ]
   },
   "T1055.001": {
-    "fetched": "2026-10-30T15:05:31.779Z",
+    "fetched": "2026-11-29T15:43:04.670Z",
     "items": [
       {
         "id": "DecoyFile",
@@ -2444,7 +2444,7 @@
     ]
   },
   "T1055.012": {
-    "fetched": "2026-10-30T15:05:32.629Z",
+    "fetched": "2026-11-29T15:43:05.481Z",
     "items": [
       {
         "id": "MemoryBoundaryTracking",
@@ -2469,7 +2469,7 @@
     ]
   },
   "T1056": {
-    "fetched": "2026-10-30T15:05:33.489Z",
+    "fetched": "2026-11-29T15:43:06.289Z",
     "items": [
       {
         "id": "RadiationHardening",
@@ -2539,7 +2539,7 @@
     ]
   },
   "T1056.001": {
-    "fetched": "2026-10-30T15:05:34.317Z",
+    "fetched": "2026-11-29T15:43:07.080Z",
     "items": [
       {
         "id": "RadiationHardening",
@@ -2564,7 +2564,7 @@
     ]
   },
   "T1059": {
-    "fetched": "2026-10-30T15:05:35.154Z",
+    "fetched": "2026-11-29T15:43:07.849Z",
     "items": [
       {
         "id": "FileAnalysis",
@@ -2644,7 +2644,7 @@
     ]
   },
   "T1059.001": {
-    "fetched": "2026-10-30T15:05:35.988Z",
+    "fetched": "2026-11-29T15:43:08.617Z",
     "items": [
       {
         "id": "FileIntegrityMonitoring",
@@ -2724,7 +2724,7 @@
     ]
   },
   "T1059.003": {
-    "fetched": "2026-10-30T15:05:36.832Z",
+    "fetched": "2026-11-29T15:43:09.394Z",
     "items": [
       {
         "id": "FileAnalysis",
@@ -2804,7 +2804,7 @@
     ]
   },
   "T1059.004": {
-    "fetched": "2026-10-30T15:05:37.671Z",
+    "fetched": "2026-11-29T15:43:10.161Z",
     "items": [
       {
         "id": "ExecutableAllowlisting",
@@ -2884,7 +2884,7 @@
     ]
   },
   "T1059.007": {
-    "fetched": "2026-10-30T15:05:38.506Z",
+    "fetched": "2026-11-29T15:43:10.930Z",
     "items": [
       {
         "id": "ContentQuarantine",
@@ -2964,7 +2964,7 @@
     ]
   },
   "T1068": {
-    "fetched": "2026-10-30T15:05:39.342Z",
+    "fetched": "2026-11-29T15:43:11.702Z",
     "items": [
       {
         "id": "MemoryBoundaryTracking",
@@ -2999,11 +2999,11 @@
     ]
   },
   "T1069": {
-    "fetched": "2026-10-30T15:05:40.244Z",
+    "fetched": "2026-11-29T15:43:12.475Z",
     "items": []
   },
   "T1070": {
-    "fetched": "2026-10-30T15:05:41.098Z",
+    "fetched": "2026-11-29T15:43:13.261Z",
     "items": [
       {
         "id": "DecoyNetworkResource",
@@ -3088,7 +3088,7 @@
     ]
   },
   "T1070.004": {
-    "fetched": "2026-10-30T15:05:41.935Z",
+    "fetched": "2026-11-29T15:43:14.031Z",
     "items": [
       {
         "id": "ContentQuarantine",
@@ -3148,7 +3148,7 @@
     ]
   },
   "T1071": {
-    "fetched": "2026-10-30T15:05:42.783Z",
+    "fetched": "2026-11-29T15:43:14.819Z",
     "items": [
       {
         "id": "PerHostDownload-UploadRatioAnalysis",
@@ -3298,7 +3298,7 @@
     ]
   },
   "T1071.001": {
-    "fetched": "2026-10-30T15:05:43.645Z",
+    "fetched": "2026-11-29T15:43:15.589Z",
     "items": [
       {
         "id": "ProtocolMetadataAnomalyDetection",
@@ -3418,7 +3418,7 @@
     ]
   },
   "T1071.002": {
-    "fetched": "2026-10-30T15:05:44.493Z",
+    "fetched": "2026-11-29T15:43:16.359Z",
     "items": [
       {
         "id": "PerHostDownload-UploadRatioAnalysis",
@@ -3543,7 +3543,7 @@
     ]
   },
   "T1078": {
-    "fetched": "2026-10-30T15:05:45.338Z",
+    "fetched": "2026-11-29T15:43:17.127Z",
     "items": [
       {
         "id": "RestoreUserAccountAccess",
@@ -3593,7 +3593,7 @@
     ]
   },
   "T1078.001": {
-    "fetched": "2026-10-30T15:05:46.178Z",
+    "fetched": "2026-11-29T15:43:17.904Z",
     "items": [
       {
         "id": "ChangeDefaultPassword",
@@ -3633,7 +3633,7 @@
     ]
   },
   "T1078.003": {
-    "fetched": "2026-10-30T15:05:47.022Z",
+    "fetched": "2026-11-29T15:43:18.691Z",
     "items": [
       {
         "id": "AccessModeling",
@@ -3678,7 +3678,7 @@
     ]
   },
   "T1078.004": {
-    "fetched": "2026-10-30T15:05:47.881Z",
+    "fetched": "2026-11-29T15:43:19.470Z",
     "items": [
       {
         "id": "AccountLocking",
@@ -3718,7 +3718,7 @@
     ]
   },
   "T1082": {
-    "fetched": "2026-10-30T15:05:48.729Z",
+    "fetched": "2026-11-29T15:43:20.270Z",
     "items": [
       {
         "id": "DecoyEnvironment",
@@ -3758,7 +3758,7 @@
     ]
   },
   "T1083": {
-    "fetched": "2026-10-30T15:05:49.558Z",
+    "fetched": "2026-11-29T15:43:21.039Z",
     "items": [
       {
         "id": "ContentQuarantine",
@@ -3818,7 +3818,7 @@
     ]
   },
   "T1087": {
-    "fetched": "2026-10-30T15:05:50.392Z",
+    "fetched": "2026-11-29T15:43:21.823Z",
     "items": [
       {
         "id": "RestoreUserAccountAccess",
@@ -3868,7 +3868,7 @@
     ]
   },
   "T1087.001": {
-    "fetched": "2026-10-30T15:05:51.241Z",
+    "fetched": "2026-11-29T15:43:22.601Z",
     "items": [
       {
         "id": "LocalAccountMonitoring",
@@ -3913,7 +3913,7 @@
     ]
   },
   "T1087.002": {
-    "fetched": "2026-10-30T15:05:52.072Z",
+    "fetched": "2026-11-29T15:43:23.382Z",
     "items": [
       {
         "id": "ChangeDefaultPassword",
@@ -3958,7 +3958,7 @@
     ]
   },
   "T1090": {
-    "fetched": "2026-10-30T15:05:52.901Z",
+    "fetched": "2026-11-29T15:43:24.151Z",
     "items": [
       {
         "id": "PerHostDownload-UploadRatioAnalysis",
@@ -4023,7 +4023,7 @@
     ]
   },
   "T1090.001": {
-    "fetched": "2026-10-30T15:05:53.740Z",
+    "fetched": "2026-11-29T15:43:24.936Z",
     "items": [
       {
         "id": "RemoteTerminalSessionDetection",
@@ -4078,7 +4078,7 @@
     ]
   },
   "T1091": {
-    "fetched": "2026-10-30T15:05:54.568Z",
+    "fetched": "2026-11-29T15:43:25.701Z",
     "items": [
       {
         "id": "IOPortRestriction",
@@ -4098,7 +4098,7 @@
     ]
   },
   "T1098": {
-    "fetched": "2026-10-30T15:05:55.407Z",
+    "fetched": "2026-11-29T15:43:26.485Z",
     "items": [
       {
         "id": "ReissueCredential",
@@ -4243,7 +4243,7 @@
     ]
   },
   "T1098.004": {
-    "fetched": "2026-10-30T15:05:56.301Z",
+    "fetched": "2026-11-29T15:43:27.285Z",
     "items": [
       {
         "id": "UserAccountPermissions",
@@ -4283,7 +4283,7 @@
     ]
   },
   "T1105": {
-    "fetched": "2026-10-30T15:05:57.132Z",
+    "fetched": "2026-11-29T15:43:28.055Z",
     "items": [
       {
         "id": "NetworkTrafficCommunityDeviation",
@@ -4343,7 +4343,7 @@
     ]
   },
   "T1106": {
-    "fetched": "2026-10-30T15:05:57.963Z",
+    "fetched": "2026-11-29T15:43:28.827Z",
     "items": [
       {
         "id": "SystemCallAnalysis",
@@ -4358,7 +4358,7 @@
     ]
   },
   "T1110": {
-    "fetched": "2026-10-30T15:05:58.800Z",
+    "fetched": "2026-11-29T15:43:29.592Z",
     "items": [
       {
         "id": "PasswordRotation",
@@ -4498,7 +4498,7 @@
     ]
   },
   "T1112": {
-    "fetched": "2026-10-30T15:05:59.646Z",
+    "fetched": "2026-11-29T15:43:30.387Z",
     "items": [
       {
         "id": "RestoreDatabase",
@@ -4518,7 +4518,7 @@
     ]
   },
   "T1114": {
-    "fetched": "2026-10-30T15:06:00.488Z",
+    "fetched": "2026-11-29T15:43:31.163Z",
     "items": [
       {
         "id": "PhysicalLinkMapping",
@@ -4668,7 +4668,7 @@
     ]
   },
   "T1114.002": {
-    "fetched": "2026-10-30T15:06:01.328Z",
+    "fetched": "2026-11-29T15:43:31.952Z",
     "items": [
       {
         "id": "EmailRemoval",
@@ -4703,7 +4703,7 @@
     ]
   },
   "T1119": {
-    "fetched": "2026-10-30T15:06:02.162Z",
+    "fetched": "2026-11-29T15:43:32.722Z",
     "items": [
       {
         "id": "FileEncryption",
@@ -4763,7 +4763,7 @@
     ]
   },
   "T1133": {
-    "fetched": "2026-10-30T15:06:02.994Z",
+    "fetched": "2026-11-29T15:43:33.492Z",
     "items": [
       {
         "id": "SessionTermination",
@@ -4773,7 +4773,7 @@
     ]
   },
   "T1134.001": {
-    "fetched": "2026-10-30T15:06:03.829Z",
+    "fetched": "2026-11-29T15:43:34.264Z",
     "items": [
       {
         "id": "CredentialRevocation",
@@ -4833,7 +4833,7 @@
     ]
   },
   "T1136": {
-    "fetched": "2026-10-30T15:06:04.663Z",
+    "fetched": "2026-11-29T15:43:35.039Z",
     "items": [
       {
         "id": "RestoreUserAccountAccess",
@@ -4883,7 +4883,7 @@
     ]
   },
   "T1136.001": {
-    "fetched": "2026-10-30T15:06:05.493Z",
+    "fetched": "2026-11-29T15:43:35.804Z",
     "items": [
       {
         "id": "AgentAuthentication",
@@ -4928,7 +4928,7 @@
     ]
   },
   "T1140": {
-    "fetched": "2026-10-30T15:06:06.355Z",
+    "fetched": "2026-11-29T15:43:36.576Z",
     "items": [
       {
         "id": "ApplicationExceptionMonitoring",
@@ -5038,7 +5038,7 @@
     ]
   },
   "T1185": {
-    "fetched": "2026-10-30T15:06:07.199Z",
+    "fetched": "2026-11-29T15:43:37.367Z",
     "items": [
       {
         "id": "NetworkTrafficSignatureAnalysis",
@@ -5088,7 +5088,7 @@
     ]
   },
   "T1189": {
-    "fetched": "2026-10-30T15:06:08.031Z",
+    "fetched": "2026-11-29T15:43:38.130Z",
     "items": [
       {
         "id": "UserGeolocationLogonPatternAnalysis",
@@ -5168,7 +5168,7 @@
     ]
   },
   "T1190": {
-    "fetched": "2026-10-30T15:06:08.861Z",
+    "fetched": "2026-11-29T15:43:38.897Z",
     "items": [
       {
         "id": "InboundSessionVolumeAnalysis",
@@ -5243,7 +5243,7 @@
     ]
   },
   "T1195": {
-    "fetched": "2026-10-30T15:06:09.695Z",
+    "fetched": "2026-11-29T15:43:39.670Z",
     "items": [
       {
         "id": "HardwareComponentInventory",
@@ -5278,7 +5278,7 @@
     ]
   },
   "T1195.002": {
-    "fetched": "2026-10-30T15:06:10.528Z",
+    "fetched": "2026-11-29T15:43:40.436Z",
     "items": [
       {
         "id": "SoftwareUpdate",
@@ -5303,7 +5303,7 @@
     ]
   },
   "T1199": {
-    "fetched": "2026-10-30T15:06:11.358Z",
+    "fetched": "2026-11-29T15:43:41.210Z",
     "items": [
       {
         "id": "PerHostDownload-UploadRatioAnalysis",
@@ -5363,11 +5363,11 @@
     ]
   },
   "T1202": {
-    "fetched": "2026-10-30T15:06:12.199Z",
+    "fetched": "2026-11-29T15:43:41.997Z",
     "items": []
   },
   "T1203": {
-    "fetched": "2026-10-30T15:06:13.045Z",
+    "fetched": "2026-11-29T15:43:42.786Z",
     "items": [
       {
         "id": "ShadowStackComparisons",
@@ -5402,7 +5402,7 @@
     ]
   },
   "T1204": {
-    "fetched": "2026-10-30T15:06:13.881Z",
+    "fetched": "2026-11-29T15:43:43.558Z",
     "items": [
       {
         "id": "FileEncryption",
@@ -5557,7 +5557,7 @@
     ]
   },
   "T1204.001": {
-    "fetched": "2026-10-30T15:06:14.740Z",
+    "fetched": "2026-11-29T15:43:44.331Z",
     "items": [
       {
         "id": "ProtocolMetadataAnomalyDetection",
@@ -5637,7 +5637,7 @@
     ]
   },
   "T1204.002": {
-    "fetched": "2026-10-30T15:06:15.571Z",
+    "fetched": "2026-11-29T15:43:45.093Z",
     "items": [
       {
         "id": "ExecutableDenylisting",
@@ -5717,7 +5717,7 @@
     ]
   },
   "T1210": {
-    "fetched": "2026-10-30T15:06:16.401Z",
+    "fetched": "2026-11-29T15:43:45.869Z",
     "items": [
       {
         "id": "MemoryBoundaryTracking",
@@ -5802,7 +5802,7 @@
     ]
   },
   "T1211": {
-    "fetched": "2026-10-30T15:06:17.234Z",
+    "fetched": "2026-11-29T15:43:46.636Z",
     "items": [
       {
         "id": "ProcessSegmentExecutionPrevention",
@@ -5837,7 +5837,7 @@
     ]
   },
   "T1212": {
-    "fetched": "2026-10-30T15:06:18.090Z",
+    "fetched": "2026-11-29T15:43:47.406Z",
     "items": [
       {
         "id": "ProcessSegmentExecutionPrevention",
@@ -5957,7 +5957,7 @@
     ]
   },
   "T1213": {
-    "fetched": "2026-10-30T15:06:18.943Z",
+    "fetched": "2026-11-29T15:43:48.174Z",
     "items": [
       {
         "id": "DataInventory",
@@ -5982,11 +5982,11 @@
     ]
   },
   "T1217": {
-    "fetched": "2026-10-30T15:06:19.783Z",
+    "fetched": "2026-11-29T15:43:48.943Z",
     "items": []
   },
   "T1218": {
-    "fetched": "2026-10-30T15:06:20.628Z",
+    "fetched": "2026-11-29T15:43:49.716Z",
     "items": [
       {
         "id": "PerHostDownload-UploadRatioAnalysis",
@@ -6191,7 +6191,7 @@
     ]
   },
   "T1219": {
-    "fetched": "2026-10-30T15:06:21.468Z",
+    "fetched": "2026-11-29T15:43:50.492Z",
     "items": [
       {
         "id": "NetworkTrafficCommunityDeviation",
@@ -6251,11 +6251,11 @@
     ]
   },
   "T1221": {
-    "fetched": "2026-10-30T15:06:22.306Z",
+    "fetched": "2026-11-29T15:43:51.263Z",
     "items": []
   },
   "T1222": {
-    "fetched": "2026-10-30T15:06:23.139Z",
+    "fetched": "2026-11-29T15:43:52.044Z",
     "items": [
       {
         "id": "RestoreConfiguration",
@@ -6280,11 +6280,11 @@
     ]
   },
   "T1482": {
-    "fetched": "2026-10-30T15:06:24.000Z",
+    "fetched": "2026-11-29T15:43:52.820Z",
     "items": []
   },
   "T1484.001": {
-    "fetched": "2026-10-30T15:06:24.834Z",
+    "fetched": "2026-11-29T15:43:53.601Z",
     "items": [
       {
         "id": "NetworkTrafficPolicyMapping",
@@ -6309,11 +6309,11 @@
     ]
   },
   "T1485": {
-    "fetched": "2026-10-30T15:06:25.693Z",
+    "fetched": "2026-11-29T15:43:54.414Z",
     "items": []
   },
   "T1486": {
-    "fetched": "2026-10-30T15:06:26.535Z",
+    "fetched": "2026-11-29T15:43:55.183Z",
     "items": [
       {
         "id": "ContentQuarantine",
@@ -6373,7 +6373,7 @@
     ]
   },
   "T1489": {
-    "fetched": "2026-10-30T15:06:27.364Z",
+    "fetched": "2026-11-29T15:43:55.982Z",
     "items": [
       {
         "id": "ServiceBinaryVerification",
@@ -6403,7 +6403,7 @@
     ]
   },
   "T1490": {
-    "fetched": "2026-10-30T15:06:28.195Z",
+    "fetched": "2026-11-29T15:43:56.776Z",
     "items": [
       {
         "id": "SoftwareInventory",
@@ -6438,7 +6438,7 @@
     ]
   },
   "T1491.002": {
-    "fetched": "2026-10-30T15:06:29.043Z",
+    "fetched": "2026-11-29T15:43:57.547Z",
     "items": [
       {
         "id": "NetworkResourceAccessMediation",
@@ -6453,15 +6453,15 @@
     ]
   },
   "T1495": {
-    "fetched": "2026-10-30T15:06:29.872Z",
+    "fetched": "2026-11-29T15:43:58.316Z",
     "items": []
   },
   "T1496": {
-    "fetched": "2026-10-30T15:06:30.757Z",
+    "fetched": "2026-11-29T15:43:59.098Z",
     "items": []
   },
   "T1497": {
-    "fetched": "2026-10-30T15:06:31.600Z",
+    "fetched": "2026-11-29T15:43:59.866Z",
     "items": [
       {
         "id": "RestoreSoftware",
@@ -6496,7 +6496,7 @@
     ]
   },
   "T1498": {
-    "fetched": "2026-10-30T15:06:32.437Z",
+    "fetched": "2026-11-29T15:44:00.634Z",
     "items": [
       {
         "id": "ProtocolMetadataAnomalyDetection",
@@ -6556,7 +6556,7 @@
     ]
   },
   "T1498.001": {
-    "fetched": "2026-10-30T15:06:33.308Z",
+    "fetched": "2026-11-29T15:44:01.419Z",
     "items": [
       {
         "id": "ApplicationProtocolCommandAnalysis",
@@ -6616,7 +6616,7 @@
     ]
   },
   "T1499": {
-    "fetched": "2026-10-30T15:06:34.149Z",
+    "fetched": "2026-11-29T15:44:02.185Z",
     "items": [
       {
         "id": "InboundSessionVolumeAnalysis",
@@ -6676,7 +6676,7 @@
     ]
   },
   "T1499.002": {
-    "fetched": "2026-10-30T15:06:34.980Z",
+    "fetched": "2026-11-29T15:44:02.969Z",
     "items": [
       {
         "id": "NetworkTrafficSignatureAnalysis",
@@ -6736,11 +6736,11 @@
     ]
   },
   "T1499.004": {
-    "fetched": "2026-10-30T15:06:35.893Z",
+    "fetched": "2026-11-29T15:44:03.757Z",
     "items": []
   },
   "T1505": {
-    "fetched": "2026-10-30T15:06:36.783Z",
+    "fetched": "2026-11-29T15:44:04.533Z",
     "items": [
       {
         "id": "HostShutdown",
@@ -6955,7 +6955,7 @@
     ]
   },
   "T1505.003": {
-    "fetched": "2026-10-30T15:06:37.617Z",
+    "fetched": "2026-11-29T15:44:05.375Z",
     "items": [
       {
         "id": "SystemCallFiltering",
@@ -7115,7 +7115,7 @@
     ]
   },
   "T1528": {
-    "fetched": "2026-10-30T15:06:38.446Z",
+    "fetched": "2026-11-29T15:44:06.239Z",
     "items": [
       {
         "id": "CredentialHardening",
@@ -7175,11 +7175,11 @@
     ]
   },
   "T1530": {
-    "fetched": "2026-10-30T15:06:39.277Z",
+    "fetched": "2026-11-29T15:44:07.019Z",
     "items": []
   },
   "T1531": {
-    "fetched": "2026-10-30T15:06:40.111Z",
+    "fetched": "2026-11-29T15:44:07.787Z",
     "items": [
       {
         "id": "AccessModeling",
@@ -7219,7 +7219,7 @@
     ]
   },
   "T1542.005": {
-    "fetched": "2026-10-30T15:06:40.942Z",
+    "fetched": "2026-11-29T15:44:08.586Z",
     "items": [
       {
         "id": "NetworkTrafficFiltering",
@@ -7269,7 +7269,7 @@
     ]
   },
   "T1543": {
-    "fetched": "2026-10-30T15:06:41.834Z",
+    "fetched": "2026-11-29T15:44:09.358Z",
     "items": [
       {
         "id": "ContentFiltering",
@@ -7349,7 +7349,7 @@
     ]
   },
   "T1547": {
-    "fetched": "2026-10-30T15:06:42.687Z",
+    "fetched": "2026-11-29T15:44:10.138Z",
     "items": [
       {
         "id": "RemoteFileAccessMediation",
@@ -7464,7 +7464,7 @@
     ]
   },
   "T1547.001": {
-    "fetched": "2026-10-30T15:06:43.525Z",
+    "fetched": "2026-11-29T15:44:10.918Z",
     "items": [
       {
         "id": "LocalFilePermissions",
@@ -7559,7 +7559,7 @@
     ]
   },
   "T1547.009": {
-    "fetched": "2026-10-30T15:06:44.365Z",
+    "fetched": "2026-11-29T15:44:11.692Z",
     "items": [
       {
         "id": "LocalFilePermissions",
@@ -7639,7 +7639,7 @@
     ]
   },
   "T1548": {
-    "fetched": "2026-10-30T15:06:45.202Z",
+    "fetched": "2026-11-29T15:44:12.463Z",
     "items": [
       {
         "id": "AccessModeling",
@@ -7819,7 +7819,7 @@
     ]
   },
   "T1548.001": {
-    "fetched": "2026-10-30T15:06:46.042Z",
+    "fetched": "2026-11-29T15:44:13.237Z",
     "items": [
       {
         "id": "AccessModeling",
@@ -7844,7 +7844,7 @@
     ]
   },
   "T1548.002": {
-    "fetched": "2026-10-30T15:06:46.875Z",
+    "fetched": "2026-11-29T15:44:14.014Z",
     "items": [
       {
         "id": "FileAnalysis",
@@ -7954,7 +7954,7 @@
     ]
   },
   "T1550.002": {
-    "fetched": "2026-10-30T15:06:47.784Z",
+    "fetched": "2026-11-29T15:44:14.781Z",
     "items": [
       {
         "id": "Application-basedProcessIsolation",
@@ -8019,7 +8019,7 @@
     ]
   },
   "T1552": {
-    "fetched": "2026-10-30T15:06:48.615Z",
+    "fetched": "2026-11-29T15:44:15.633Z",
     "items": [
       {
         "id": "FileAnalysis",
@@ -8159,7 +8159,7 @@
     ]
   },
   "T1552.001": {
-    "fetched": "2026-10-30T15:06:49.460Z",
+    "fetched": "2026-11-29T15:44:16.399Z",
     "items": [
       {
         "id": "FileIntegrityMonitoring",
@@ -8264,7 +8264,7 @@
     ]
   },
   "T1552.004": {
-    "fetched": "2026-10-30T15:06:50.292Z",
+    "fetched": "2026-11-29T15:44:17.170Z",
     "items": [
       {
         "id": "Multi-factorAuthentication",
@@ -8314,11 +8314,11 @@
     ]
   },
   "T1553.005": {
-    "fetched": "2026-10-30T15:06:51.132Z",
+    "fetched": "2026-11-29T15:44:17.945Z",
     "items": []
   },
   "T1555": {
-    "fetched": "2026-10-30T15:06:51.961Z",
+    "fetched": "2026-11-29T15:44:18.713Z",
     "items": [
       {
         "id": "FileEviction",
@@ -8398,7 +8398,7 @@
     ]
   },
   "T1556": {
-    "fetched": "2026-10-30T15:06:52.812Z",
+    "fetched": "2026-11-29T15:44:19.489Z",
     "items": [
       {
         "id": "LocalFilePermissions",
@@ -8543,7 +8543,7 @@
     ]
   },
   "T1557": {
-    "fetched": "2026-10-30T15:06:53.662Z",
+    "fetched": "2026-11-29T15:44:20.272Z",
     "items": [
       {
         "id": "ApplicationProtocolCommandAnalysis",
@@ -8598,7 +8598,7 @@
     ]
   },
   "T1557.001": {
-    "fetched": "2026-10-30T15:06:54.624Z",
+    "fetched": "2026-11-29T15:44:21.045Z",
     "items": [
       {
         "id": "ApplicationProtocolCommandAnalysis",
@@ -8653,7 +8653,7 @@
     ]
   },
   "T1558": {
-    "fetched": "2026-10-30T15:06:55.461Z",
+    "fetched": "2026-11-29T15:44:21.828Z",
     "items": [
       {
         "id": "Token-basedAuthentication",
@@ -8763,7 +8763,7 @@
     ]
   },
   "T1560.001": {
-    "fetched": "2026-10-30T15:06:56.304Z",
+    "fetched": "2026-11-29T15:44:22.614Z",
     "items": [
       {
         "id": "FileEncryption",
@@ -8823,7 +8823,7 @@
     ]
   },
   "T1565": {
-    "fetched": "2026-10-30T15:06:57.158Z",
+    "fetched": "2026-11-29T15:44:23.393Z",
     "items": [
       {
         "id": "FileEncryption",
@@ -8948,7 +8948,7 @@
     ]
   },
   "T1565.001": {
-    "fetched": "2026-10-30T15:06:57.995Z",
+    "fetched": "2026-11-29T15:44:24.166Z",
     "items": [
       {
         "id": "RestoreFile",
@@ -9008,7 +9008,7 @@
     ]
   },
   "T1566": {
-    "fetched": "2026-10-30T15:06:58.832Z",
+    "fetched": "2026-11-29T15:44:24.937Z",
     "items": [
       {
         "id": "NetworkTrafficFiltering",
@@ -9183,7 +9183,7 @@
     ]
   },
   "T1566.001": {
-    "fetched": "2026-10-30T15:06:59.666Z",
+    "fetched": "2026-11-29T15:44:25.707Z",
     "items": [
       {
         "id": "NetworkTrafficSignatureAnalysis",
@@ -9343,7 +9343,7 @@
     ]
   },
   "T1566.002": {
-    "fetched": "2026-10-30T15:07:00.491Z",
+    "fetched": "2026-11-29T15:44:26.490Z",
     "items": [
       {
         "id": "DataInventory",
@@ -9518,7 +9518,7 @@
     ]
   },
   "T1567": {
-    "fetched": "2026-10-30T15:07:01.324Z",
+    "fetched": "2026-11-29T15:44:27.285Z",
     "items": [
       {
         "id": "RemoteTerminalSessionDetection",
@@ -9578,11 +9578,11 @@
     ]
   },
   "T1569.002": {
-    "fetched": "2026-10-30T15:07:02.163Z",
+    "fetched": "2026-11-29T15:44:28.055Z",
     "items": []
   },
   "T1570": {
-    "fetched": "2026-10-30T15:07:02.992Z",
+    "fetched": "2026-11-29T15:44:28.826Z",
     "items": [
       {
         "id": "PerHostDownload-UploadRatioAnalysis",
@@ -9642,7 +9642,7 @@
     ]
   },
   "T1571": {
-    "fetched": "2026-10-30T15:07:03.834Z",
+    "fetched": "2026-11-29T15:44:29.601Z",
     "items": [
       {
         "id": "PerHostDownload-UploadRatioAnalysis",
@@ -9702,7 +9702,7 @@
     ]
   },
   "T1573.001": {
-    "fetched": "2026-10-30T15:07:04.666Z",
+    "fetched": "2026-11-29T15:44:30.385Z",
     "items": [
       {
         "id": "Client-serverPayloadProfiling",
@@ -9762,7 +9762,7 @@
     ]
   },
   "T1574": {
-    "fetched": "2026-10-30T15:07:05.504Z",
+    "fetched": "2026-11-29T15:44:31.184Z",
     "items": [
       {
         "id": "DecoyFile",
@@ -9887,43 +9887,43 @@
     ]
   },
   "T1584.005": {
-    "fetched": "2026-10-30T15:07:06.689Z",
+    "fetched": "2026-11-29T15:44:31.960Z",
     "items": []
   },
   "T1588": {
-    "fetched": "2026-10-30T15:07:07.521Z",
+    "fetched": "2026-11-29T15:44:32.726Z",
     "items": []
   },
   "T1588.001": {
-    "fetched": "2026-10-30T15:07:08.353Z",
+    "fetched": "2026-11-29T15:44:33.492Z",
     "items": []
   },
   "T1588.006": {
-    "fetched": "2026-10-30T15:07:09.195Z",
+    "fetched": "2026-11-29T15:44:34.261Z",
     "items": []
   },
   "T1592": {
-    "fetched": "2026-10-30T15:07:10.024Z",
+    "fetched": "2026-11-29T15:44:35.027Z",
     "items": []
   },
   "T1595": {
-    "fetched": "2026-10-30T15:07:10.860Z",
+    "fetched": "2026-11-29T15:44:35.794Z",
     "items": []
   },
   "T1598.002": {
-    "fetched": "2026-10-30T15:07:11.696Z",
+    "fetched": "2026-11-29T15:44:36.579Z",
     "items": []
   },
   "T1601": {
-    "fetched": "2026-10-30T15:07:12.543Z",
+    "fetched": "2026-11-29T15:44:37.349Z",
     "items": []
   },
   "T1602": {
-    "fetched": "2026-10-30T15:07:13.470Z",
+    "fetched": "2026-11-29T15:44:38.129Z",
     "items": []
   },
   "T1608.001": {
-    "fetched": "2026-10-30T15:07:14.357Z",
+    "fetched": "2026-11-29T15:44:38.913Z",
     "items": []
   },
   "T1611": {
