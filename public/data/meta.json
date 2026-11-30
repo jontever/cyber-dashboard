@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:42:40.011Z",
+  "generatedAt": "2026-11-30T01:28:13.292Z",
   "siteUrl": "https://www.cyberteam.uk",
   "sources": {
     "kev": {
@@ -36,7 +36,7 @@
     },
     "d3fend": {
       "ok": true,
-      "requestsThisRun": 150,
+      "requestsThisRun": 5,
       "failures": 0,
       "cachedTechniques": 155
     },
