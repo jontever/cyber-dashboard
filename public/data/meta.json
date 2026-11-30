@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:28:13.292Z",
+  "generatedAt": "2026-11-30T19:30:23.810Z",
   "siteUrl": "https://www.cyberteam.uk",
   "sources": {
     "kev": {
@@ -31,12 +31,12 @@
     "epss": {
       "ok": true,
       "url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
-      "scoreDate": "2026-11-29T12:00:22Z",
+      "scoreDate": "2026-11-30T12:00:22Z",
       "scored": 1806
     },
     "d3fend": {
       "ok": true,
-      "requestsThisRun": 5,
+      "requestsThisRun": 0,
       "failures": 0,
       "cachedTechniques": 155
     },
