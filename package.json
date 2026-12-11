@@ -16,7 +16,7 @@
     "feeds": "node scripts/build-feeds.mjs"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.2",
     "@fontsource/space-grotesk": "5.3.0",
     "next": "16.4.3",
     "react": "19.3.1",
