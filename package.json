@@ -23,6 +23,6 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "js-yaml": "5.5.0"
+    "js-yaml": "5.5.1"
   }
 }
