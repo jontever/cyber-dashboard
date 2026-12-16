@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T02:13:11.902Z",
+  "generatedAt": "2026-12-16T02:28:58.901Z",
   "siteUrl": "https://www.cyberteam.uk",
   "sources": {
     "kev": {
       "ok": true,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "catalogVersion": "2026.12.11",
-      "dateReleased": "2026-12-11T20:18:40.5654Z",
-      "count": 1826
+      "catalogVersion": "2026.12.15",
+      "dateReleased": "2026-12-15T17:48:53.3599Z",
+      "count": 1828
     },
     "attack": {
       "ok": true,
@@ -31,8 +31,8 @@
     "epss": {
       "ok": true,
       "url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
-      "scoreDate": "2026-12-14T12:00:20Z",
-      "scored": 1826
+      "scoreDate": "2026-12-15T12:00:21Z",
+      "scored": 1828
     },
     "d3fend": {
       "ok": true,
@@ -48,11 +48,11 @@
   },
   "warnings": [],
   "coverage": {
-    "total": 1826,
+    "total": 1828,
     "directCtid": 419,
-    "heuristicRules": 1166,
+    "heuristicRules": 1168,
     "unmapped": 241,
-    "withEpss": 1826,
+    "withEpss": 1828,
     "techniques": 155,
     "techniquesWithD3fend": 127,
     "vendorsWithQid": 155,
