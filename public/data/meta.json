@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23T14:03:16.958Z",
+  "generatedAt": "2026-12-23T23:46:01.899Z",
   "siteUrl": "https://www.cyberteam.uk",
   "sources": {
     "kev": {
       "ok": true,
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-      "catalogVersion": "2026.12.22",
-      "dateReleased": "2026-12-22T17:44:22.387Z",
-      "count": 1863
+      "catalogVersion": "2026.12.23",
+      "dateReleased": "2026-12-23T17:48:01.4745Z",
+      "count": 1867
     },
     "attack": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json",
-      "version": "20.1"
+      "version": "20.2"
     },
     "capec": {
       "ok": true,
@@ -32,7 +32,7 @@
       "ok": true,
       "url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
       "scoreDate": "2026-12-23T12:00:20Z",
-      "scored": 1863
+      "scored": 1867
     },
     "d3fend": {
       "ok": true,
@@ -42,20 +42,20 @@
     },
     "wikidata": {
       "ok": true,
-      "requestsThisRun": 0,
-      "resolved": 159
+      "requestsThisRun": 2,
+      "resolved": 160
     }
   },
   "warnings": [],
   "coverage": {
-    "total": 1863,
+    "total": 1867,
     "directCtid": 419,
-    "heuristicRules": 1197,
-    "unmapped": 247,
-    "withEpss": 1863,
+    "heuristicRules": 1199,
+    "unmapped": 249,
+    "withEpss": 1867,
     "techniques": 155,
     "techniquesWithD3fend": 127,
-    "vendorsWithQid": 158,
-    "vendors": 310
+    "vendorsWithQid": 159,
+    "vendors": 312
   }
 }
