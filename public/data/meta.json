@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:39:40.653Z",
+  "generatedAt": "2026-12-27T22:58:40.632Z",
   "siteUrl": "https://www.cyberteam.uk",
   "sources": {
     "kev": {
@@ -20,13 +20,8 @@
       "patterns": 559
     },
     "ctid": {
-      "ok": true,
-      "kevFile": "mappings/kev/attack-16.1/kev-07.28.2025/enterprise/kev-07.28.2025_attack-16.1-enterprise.json",
-      "nistFile": "mappings/nist_800_53/attack-16.1/nist_800_53-rev5/enterprise/nist_800_53-rev5_attack-16.1-enterprise.json",
-      "autoDiscovered": true,
-      "kevSnapshot": "07/28/2025",
-      "kevAttackVersion": "16.1",
-      "nistAttackVersion": "16.1"
+      "ok": false,
+      "error": "https://raw.githubusercontent.com/center-for-threat-informed-defense/mappings-explorer/main/mappings/kev/attack-16.1/kev-07.28.2025/enterprise/kev-07.28.2025_attack-16.1-enterprise.json: HTTP 503"
     },
     "epss": {
       "ok": true,
@@ -46,15 +41,17 @@
       "resolved": 160
     }
   },
-  "warnings": [],
+  "warnings": [
+    "ctid unavailable this run: enrichment skipped."
+  ],
   "coverage": {
     "total": 1867,
-    "directCtid": 419,
-    "heuristicRules": 1199,
-    "unmapped": 249,
+    "directCtid": 0,
+    "heuristicRules": 1558,
+    "unmapped": 309,
     "withEpss": 1867,
-    "techniques": 155,
-    "techniquesWithD3fend": 127,
+    "techniques": 10,
+    "techniquesWithD3fend": 9,
     "vendorsWithQid": 159,
     "vendors": 312
   }
