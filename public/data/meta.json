@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:31:30.591Z",
+  "generatedAt": "2026-12-29T15:14:15.304Z",
   "siteUrl": "https://www.cyberteam.uk",
   "sources": {
     "kev": {
@@ -31,7 +31,7 @@
     "epss": {
       "ok": true,
       "url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
-      "scoreDate": "2026-12-28T12:00:19Z",
+      "scoreDate": "2026-12-29T12:00:20Z",
       "scored": 1870
     },
     "d3fend": {
@@ -42,7 +42,7 @@
     },
     "wikidata": {
       "ok": true,
-      "requestsThisRun": 1,
+      "requestsThisRun": 0,
       "resolved": 161
     }
   },
